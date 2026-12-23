@@ -1428,7 +1428,6 @@
 	"info.zenith.mining_arrow.diamond": "Разрушает блоки, как алмазная кирка",
 	
 	"comment_id": "/Misc",
-	"generic.reachDistance": "Расстояние досягаемости",
 	"info.apoth.modifier_disabled": "Этот модификатор отключен",
 	"itemGroup.zenith": "Zenith",
     "itemGroup.zenith.adventure": "Zenith: Adventure Module",

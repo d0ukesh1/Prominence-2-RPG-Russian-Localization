@@ -754,5 +754,9 @@
   "tag.betternether.willow_logs":"Ивовые брёвна",
   "upgrade.betternether.bowl_upgrade":"Незеритовое улучшение жаровни",
   "upgrade.betternether.cincinnasite_diamond_upgrade":"Алмазное улучшение цинцинназитового снаряжения",
-  "upgrade.betternether.flaming_ruby_upgrade":"Огнерубиновое улучшение"
+  "upgrade.betternether.flaming_ruby_upgrade":"Огнерубиновое улучшение",
+  "gamerule.growLargeAnchorTrees": "Выращивать большие якорные деревья",
+  "gamerule.growLargeAnchorTrees.description": "Контролирует, растёт ли из 2x2 саженцев якорного дерева, посаженных на земле, гигантское якорное дерево вверх. Не влияет на деревья, генерируемые естественным образом.",
+  "gamerule.growLargeWillows": "Выращивать большие ивы",
+  "gamerule.growLargeWillows.description": "Контролирует, растёт ли из 2x2 саженцев ивы гигантская ива. Не влияет на деревья, генерируемые естественным образом."
 }

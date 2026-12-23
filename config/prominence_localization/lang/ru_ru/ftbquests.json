@@ -91,6 +91,8 @@
     " &7Minecells":" &7Клетки майнкрафта",
     
     
+  "&7To find the Insufferable Crypt, interact with the Overworld portal again.": "&7Чтобы найти Несносную крипту, снова взаимодействуйте с порталом Верхнего мира.",
+  "&7YOU CANNOT FIND IT IN THE PRISON DIMENSION; THIS HAS BEEN CHANGED": "&7НАЙТИ ЕЁ В ИЗМЕРЕНИИ ТЮРЬМЫ НЕЛЬЗЯ; ЭТО ИЗМЕНИЛОСЬ",
     "_comment": "-------------------------------------- file a_jolly_christmas.snbt --------------------------------------",
     "Defeat one of the first Two bosses to claim this!":"Победите одного из первых двух боссов, чтобы получить это!",
     "Christmas Present - First Bossfight":"Рождественский подарок - первый бой с боссом",
@@ -109,6 +111,9 @@
     " &bA Jolly Christmas!":" &bВеселого Рождества!",
     
     
+  "&7Finish the Getting started Chapter to start this.": "&7Завершите главу «Начало», чтобы начать это.",
+  "Defeat Magus to claim this Gift": "Победите Магуса, чтобы получить этот подарок",
+  "Finish the Assault for this!": "Завершите Штурм, чтобы получить это!",
     "_comment": "-------------------------------------- file applied_energistics_2.snbt --------------------------------------",
     "&7A wrench made of Certus Quartz Crystal or Nether Quartz. Useful for rotating blocks, and removing individual parts from cables.":"&7Гаечный ключ из кристалла истинного кварца или кварца Нижнего мира. Полезен для поворота блоков и удаления отдельных частей из кабелей.",
     "&7This Wrench is great for also moving Growth Accelerators without picking up the block and also picking up ME Drives, since it drops all items directly into your inventory!":"&7Этот гаечный ключ также отлично подходит для перемещения ускорителей роста без поднятия блока, а также для поднятия ME-дисков, так как он сбрасывает все предметы прямо в ваш инвентарь!",
@@ -309,6 +314,17 @@
     "&9 Applied Energistics 2": "&9 Энергетика",
     
     
+  "&7Made in the Inscriber, this is a vital component to everything in AE2": "&7Созданный в вырезателе, это жизненно важный компонент для всего в AE2",
+  "&7Glass, but no liner.": "&7Стекло, но без подкладки.",
+  "&7Minimum size of 3x3x3 (which defines a 1x1x1 volume)": "&7Минимальный размер 3x3x3 (определяет объём 1x1x1)",
+  "&7All spatial pylons must be in the outside bounding box": "&7Все пространственные пилоны должны находиться в наружной ограничивающей рамке",
+  "&7All spatial pylons must be on the same network": "&7Все пространственные пилоны должны находиться в одной сети",
+  "&7All pylons must be at least 2 blocks long": "&7Все пилоны должны быть длиной не менее 2 блоков",
+  "&9With this setup you will be able to access your Storage from anywhere, at any time, no matter what dimension you are.&r&n&l": "&9С этой настройкой вы сможете получить доступ к своему хранилищу из любой точки, в любое время, независимо от того, в каком измерении вы находитесь.&r&n&l",
+  "Obtain a Wireless Terminal": "Получите беспроводной терминал",
+  "Wifi but for Storage": "Wi-Fi, но для хранилища",
+  "Stacking NBTS": "Стек NBT",
+  "Any Facade": "Любой фасад",
     "_comment": "-------------------------------------- file archon.snbt --------------------------------------",
     "Welcome to the world of runes. This is where we make use of runes and mana to create magic spells, weaponry and even armor. Are you ready to learn the world of sorcery and runes?": "Добро пожаловать в мир рун. Здесь мы используем руны и ману для создания заклинаний, оружия и даже брони. Готовы ли вы постигнуть мир колдовства и рун?",
     "Are you ready to become a Sorcerer?": "Готовы ли вы стать волшебником?",
@@ -461,6 +477,9 @@
     "&c&l S'kellak's Forge": "&c&l Кузница С'келлака",
 
 
+  "Make a Hardening Crystal": "Сделайте кристалл затвердевания",
+  "&dMastery of Thunderwrath": "&dМастерство Громогнева",
+  "&dMastery of A'zhar": "&dМастерство А'зхара",
     "_comment":"-------------------------------------- file backpacks.snbt --------------------------------------",
     "&7Traveler's Backpacks are the best way to carry more loot around you.": "&7Рюкзаки путешественника — лучший способ носить с собой больше добычи.",
     "&7Can be accessed by holding it in the Main hand and right-clicking": "&7Открыть его можно, держа в основной руке и нажав правую кнопку мыши.",
@@ -540,6 +559,11 @@
     "&e Backpacks": "&e Рюкзаки",
 
 
+  "&7The Backpack is equippable on the back by clicking the \\\"Equip\\\" button in the backpack GUI, located on the right side just above the player's inventory slots.": "&7Рюкзак можно экипировать на спину, нажав кнопку «Экипировать» в интерфейсе рюкзака, расположенную справа, чуть выше слотов инвентаря игрока.",
+  "&7The Cake is a lie": "&7Торта не существует",
+  "Backpack Upgrades": "Улучшения рюкзака",
+  "&7Looks like an Anvil, works like one, breaks like one too. Reverts to a Blank Upgrade once broken.": "&7Выглядит как наковальня, работает как она и ломается как она. После поломки возвращается к пустому улучшению.",
+  "&7Works like a stonecutter. That's it.": "&7Работает как камнерез. Всё.",
     "_comment":"-------------------------------------- file botania.snbt --------------------------------------",
     "It's time for you to play with nature. What we're going to be looking at is how to make use of the natural mana and soil to gain powerful artifacts and maybe farms. Are you ready?": "Пришло время поиграть с природой. Мы рассмотрим, как использовать естественную ману и почву для получения могущественных артефактов и, возможно, ферм. Вы готовы?",
     "Don't forget to check the Advancements for more hints too.": "Не забудьте также заглянуть в достижения, чтобы получить больше подсказок.",
@@ -589,6 +613,12 @@
     " &aBotania": " &aБотания",
 
 
+  "Get Started": "Начните",
+  "Seedling's First Steps": "Первые шаги саженца",
+  "Natural Alchemy": "Природная алхимия",
+  "&eEcstatic Vivace": "&eЭкстатичное виваче",
+  "Round Two!": "Второй раунд!",
+  "I hope you didn't cheat.": "Надеюсь, вы не читерили.",
     "_comment":"-------------------------------------- file c_bewitchment.snbt --------------------------------------",
     "Witchcraft, Magic and more": "Колдовство, магия и не только",
     "Witch's First Steps": "Первые шаги ведьмы",
@@ -766,6 +796,10 @@
     "In World Rituals": "Ритуалы в мире",
     "&c Witchcraft \\\\& Rituals": "&c Колдовство и ритуалы",
 
+  "&7Known to be dropped by Tall grass.": "&7Известно, что выпадает из высокой травы.",
+  "&7This section details the Witch Oven and its byproducts used for magical purposes.": "&7Этот раздел описывает Ведьминскую печь и её побочные продукты, используемые в магических целях.",
+  "&7Birch is a tree of healing and protection. Due to its silvery appearance, this tree is sometimes called the \\\"White Lady of the Woods\\\" and is associated with the Goddess Brigid.": "&7Берёза — дерево исцеления и защиты. Из-за своего серебристого внешнего вида его иногда называют «Белая дама леса» и связывают с богиней Бригит.",
+  "Creature Rites": "Ритуалы существ",
     "_comment":"-------------------------------------- file collectibles.snbt --------------------------------------",
     "Hello young explorer! Welcome to the Explorer's Journal where you will gather items that you wouldn't actively find. Are you up for the challenge?": "Приветствую, юный исследователь! Добро пожаловать в Журнал исследователя, где вы будете собирать предметы, которые не так просто найти в обычном путешествии. Готовы принять вызов?",
     "Begin the Hunt": "Начать охоту",
@@ -1042,6 +1076,8 @@
     " &6Create": " &6Прогулка по Create",
 
 
+  "Any Valve Handles": "Любые ручки клапанов",
+  "Valve Handles": "Ручки клапанов",
     "_comment":"-------------------------------------- file d_the_art_of_transmogrification.snbt --------------------------------------",
     "&dTransmogrification&7 is a type of magic that allows you to &echange the shape of any object without altering its function&7, letting you to mask your items into another, including weapons and armors. It does not give any benefit aside from being purely cosmetic.": "&dТрансмогрификация&7 — это вид магии, позволяющий &eизменять форму любого предмета, не меняя его функций&7, давая вам возможность замаскировать ваши предметы под другие, включая оружие и броню. Это не даёт никаких преимуществ, являясь исключительно косметическим изменением.",
     "The Art of Transmogrification": "Искусство трансмогрификации",
@@ -1780,6 +1816,8 @@
     "title: \" &eCombat \\\\& Gear\"": "title: \" &eБой и экипировка\"",
 
 
+  "&6Difficulty:&e Medium": "&6Сложность:&e Средняя",
+  "&eArtifact Options": "&eВарианты артефактов",
     "_comment":"-------------------------------------- file elhasturian_era.snbt --------------------------------------",
     "&cFinish all chapters of Void's Invasion to unlock this expansion's story line.": "&cЗавершите все главы Вторжения Пустоты, чтобы открыть сюжетную линию этой истории.",
     "&8English||{@pagebreak}||&cTermina todos los capitulos de Void's Invasion para desbloquear la campaña de esta expansión.||&8Español": "",
@@ -1914,6 +1952,7 @@
     " Hasturian Era": " Хастурианская Эра",
 
 
+  "The Fallen Archmage": "Падший архимаг",
     "_comment":"-------------------------------------- file gadgets.snbt --------------------------------------",
     "Single-block Generator for Cobblestone!": "Одноблочный генератор булыжника!",
     "Single-block Generator for Basalt!": "Одноблочный генератор базальта!",
@@ -2145,6 +2184,8 @@
     "&eOut of Vaaz to the Unknown!": "&eИз Вааза — в неизведанное!",
 
 
+  "Click here to continue": "Нажмите здесь, чтобы продолжить",
+  "&7To enable PvP between party members, use &e/opacpvp&7. Keep in mind all players that engage on PvP need to enable it.": "&7Чтобы включить PvP между членами группы, используйте &e/opacpvp&7. Учтите, что все игроки, участвующие в PvP, должны включить его.",
     "_comment":"-------------------------------------- file main_story.snbt --------------------------------------",
     "&eRecommended Level: 15": "&eРекомендуемый уровень: 15",
     "&7&oThe Gauntlet, once the vigilant watcher and first herald of the Nether, hath now fallen to the dark embrace of the Void. Slaved upon being one of the Void's heralds, it now threatens its own realm with its destruction.": "&7&oДлань Нижнего мира, когда-то бдительный страж и первый вестник Преисподней, ныне пала в тёмные объятия Пустоты. Порабощённая и ставшая одним из вестников Пустоты, она теперь угрожает разрушением собственному царству.",
@@ -2316,6 +2357,29 @@
     " Void's Invasion": " Вторжение Пустоты",
 
 
+  "&7Iratus the Red looks for strong opponents and never steps back. He heals with every hit he lands.": "&7Иратус Красный ищет сильных противников и никогда не отступает. Он восстанавливается с каждым своим ударом.",
+  "&7Buy a Boss Ticket from S'kellak and use it on the ground in the Overworld to open the way to his arena. The ticket is used up when the arena opens. If S'kellak won't trade, finish his own quests first.": "&7Купите Билет босса у С'келлака и используйте его на земле в Верхнем мире, чтобы открыть путь к его арене. Билет расходуется при открытии арены. Если С'келлак не торгует, сначала завершите его собственные задания.",
+  "&7Nobody outruns him, not even on a mount.": "&7Его не обгоняет никто, даже на маунте.",
+  "Blood for the Blood God": "Кровь для Бога крови",
+  "&4From the spirit of a being with only rage left.": "&4Из духа существа, у которого осталась только ярость.",
+  "&7Defeat &cIratus the Red": "&7Победите &cИратуса Красного",
+  "&cIratus the Red": "&cИратус Красный",
+  "Void Touched Transmog": "Трансмог, тронутый Пустотой",
+  "Craft a Dreadtide and hold it ": "Выкуйте Прилив Страха и держите его ",
+  "Build the Ritual in the Primordial Abyss": "Постройте ритуал в Первозданной бездне",
+  "Oh the Misery": "О, какое горе",
+  "&7Resetting the Artifact skill tree can be done with the Primordial Scroll, similar to the Knowledge Scroll. You will need to buy this item from &6S'kellak&7 himself using a Cinderstone Trophy.": "&7Сброс дерева навыков артефакта можно выполнить с помощью Первозданного свитка, похожего на Свиток знаний. Вам понадобится купить этот предмет у &6С'келлака&7 лично за Трофей из Пепельного камня.",
+  "Through the Gaunlet": "Сквозь Гаунлет",
+  "Night Vanquisher": "Ночной истребитель",
+  "Blackstone Golem": "Горем из чёрного камня",
+  "Restless Sleepwalker": "Беспокойный бродяга",
+  "Obsidian Obliterator": "Обсидиановый уничтожитель",
+  "The Final eye": "Последний глаз",
+  "&eUnlock 21-50 Leveling": "&eРазблокируйте уровни 21-50",
+  "&eResetting your Artifact Knowledge": "&eСброс ваших знаний артефакта",
+  "&8English||{@pagebreak}||&eNivel Recomendado: 15||&8Español": "",
+  "&8English||{@pagebreak}||&eNivel Recomendado: 50||&8Español": "",
+  "&8English||{@pagebreak}||&6\\\"Para invocar al último heraldo||&8Español": "",
     "_comment":"-------------------------------------- file modern_industrialization.snbt --------------------------------------",
     "Remember, this guidebook is very very important in order to progress in case you're lost on what to do. Please take the time and read them when needed.": "Помните, это руководство очень и очень важно для прогресса, если вы не знаете, что делать дальше. Пожалуйста, уделяйте время и читайте его при необходимости.",
     "Hello, young technician! I am here to help guide you through the factory world of Modern Industrialization. It may be a bit overwhelming at first, but it won't hurt too much, right?": "Здравствуйте, юный техник! Я здесь, чтобы помочь вам освоиться в заводском мире Modern Industrialization. Поначалу это может показаться немного пугающим, но ведь это не так страшно, верно?",
@@ -2478,6 +2542,7 @@
     " &6Modern Industrialization": " &6Переход к современности",
 
 
+  "Steel Ingots": "Стальные слитки",
     "_comment":"-------------------------------------- file powah.snbt --------------------------------------",
     "The book will help you understand the mod if needed.": "Эта книга поможет вам разобраться в моде, если это необходимо.",
     "Welcome to Powah! A generator mod used to power machinery of almost every tech available. Learning how to use them will give you the power to function your machinery without the need to use fuel.": "Добро пожаловать в Powah! Это мод на генераторы, которые питают механизмы практически любой доступной технической сборки. Научившись использовать их, вы сможете обеспечивать работу ваших механизмов без необходимости тратить топливо.",
@@ -2777,6 +2842,9 @@
     " &dUnique Weaponry": " &dУникальное оружие",
     
 
+  "&7There is a Encryption on this Weapon by one of its previous Wielders. You can make out the first two letters. \\\"Br-\\\". The handle still oozes with a heat you wouldn't expect from such a oddly cold weapon. While holding it you feel as if someone made a joke a couple hundred times too much.": "&7На этом оружии есть шифр от одного из его прежних владельцев. Вы можете разобрать первые две буквы. «Br-». Ручка всё ещё сочится теплом, которого вы не ожидаете от столь странно холодного оружия. Держа его, вы чувствуете, будто кто-то пошутил слишком много раз.",
+  "&7The Runic forge is used to only some improve Simply Swords. You can fully unleash the power of the lichblade and the Dormant relic by adding 8 Runic tablets to them. You can also use the Runic Forge to add and remove Gems from weapons. ": "&7Руническая кузница улучшает только некоторые Simply Swords. Вы можете полностью раскрыть силу клинка лича и дремлющей реликвии, добавив к ним 8 рунических таблеток. Также с помощью рунической кузницы можно добавлять и снимать драгоценные камни с оружия. ",
+  "&6Only a handful of Simply Swords work with the runic forge!&r": "&6Только немногие Simply Swords работают с рунической кузницей!&r",
     "_comment":"-------------------------------------- file tech_reborn.snbt --------------------------------------",
     "Welcome to Tech Reborn! A tech mod that provides options for power power generation, power storage, bulk item storage, tools and the creation of materials from energy and scrap.": "Добро пожаловать в Tech Reborn! Этот технический мод предлагает различные способы генерации и хранения энергии, массового хранения предметов, создания инструментов и производства материалов из энергии и утильсырья.",
     "Time to get tapping, here is a sapling to help you get started. \\\\n\\\\n By right-clicking the tree tap on the orange spots of a rubber tree you are able to extract sap that can be smelted into rubber. ": "Пора собирать сок! Вот саженец, который поможет вам начать. \\\\n\\\\nНажимая правой кнопкой мыши краником по оранжевым пятнам каучукового дерева, вы сможете добыть сок, который можно переплавить в резину.",
@@ -2900,6 +2968,7 @@
     " &9Tech Reborn": " &9Возрождение технологий",
 
 
+  "Iridium Ore": "Иридиевая руда",
     "_comment":"-------------------------------------- file the_nether.snbt --------------------------------------",
     "Enter the Nether": "Войдите в Нижний мир",
     "Enter &cThe Nether": "Войдите в &cНижний мир",
@@ -3025,6 +3094,7 @@
     " &cThe Nether": " &cНижний мир",
 
 
+  "&4Finding a Nether City.&r These Cities can be a good source of Netherite and Scrap and a ton of other good gear that can help you on your journey. &eThe City is mostly made out of Quartz and Cinnasite.&r": "&4Поиск города Низшего мира.&r Эти города — хороший источник незерита и металлолома, а также множества другой полезной экипировки, которая поможет вам в путешествии. &eГород в основном построен из кварца и цинназита.&r",
     "_comment":"-------------------------------------- file the_scarred_night.snbt --------------------------------------",
     "&eOnly available through October 20th to November 12th": "&eДоступно только с 20 октября по 12 ноября",
     "&cHalloween Event": "&cХэллоуинское событие",
@@ -3256,58 +3326,12 @@
     "Find a Phantom Citadel": "Найдите Цитадель фантомов",
     " &dThe End of Time": " &dКонец времён",
 
+  "&7Crafted using aquatic items": "&7Создано из водных предметов",
     "_comment":"-------------------------------------- file the_scarred_night.snbt --------------------------------------",
-    "&eOnly available through October 20th to November 12th":"&eДоступен только с 20-го октября до 12-го ноября",
-    "&cHalloween Event":"&cХэллоуинский ивент",
-    "&ePlay Prominence during the Halloween event":"&eСыграйте в Prominence во время хэллоуинского события",
-    "&eI feel something in the air...":"&eЯ чувствую что-то в воздухе...",
-    "&7To carve a pumpkin, we first need a pumpkin.":"&7Чтобы вырезать тыкву, нам сначала понадобится тыква.",
-    "&e- Crow's Guide to Destroy the Scarecrows, Page 1":"&e- Воронье руководство по уничтожению пугал, страница 1",
-    "&8[Click to read the Guide Page]":"&8[Нажмите, чтобы прочитать страницу руководства]",
-    "Get a Pumpkin":"Получите тыкву",
-    "&eGetting ready to Carve (Page 1)":"&eПодготовка к вырезке (Страница 1)",
-    "&7The Scarecrows have been invading the our world for hundreds of years now.":"&7Пугала вторгались в наш мир на протяжении сотен лет.",
-    "&7We need you to summon their devious leader and defeat him. We have a really nice reward for you if you do so.":"&7Мы хотим, чтобы вы призвали их коварного лидера и победили его. У нас есть очень хорошая награда для вас в случае победы.",
-    "&7We will give you our book, it has all we know about the scarecrow and its leader, it should be good enough for you to summon it and free us of their domain.":"&7Мы дадим вам нашу книгу, в ней есть все, что мы знаем о пугалах и их лидере, её должно быть достаточно, чтоб вы призвали его и освободили нас от их напасти.",
-    "&7Kind Regards,":"&7С уважением,",
-    "&7The Crows":"&7Вороны.",
-    "The Crows' Guide to destroy the scarecrows":"Воронье руководство по уничтожению пугал",
-    "&8[Click for more information]":"&8[Нажмите для большей информации]",
-    "&cBounty: &eLeader of the Scarecrows":"&cОхота за головами: &eЛидер Пугала",
-    "&7Now you have a pumpkin, so let's get your tool, the shears.":"&7Теперь у нас есть тыква, так что давайте получим наш инструмент, ножницы.",
-    "&e- Crow's Guide to Destroy the Scarecrows, Page 2":"&e- Воронье руководство по уничтожению пугал, страница 2",
-    "&eThe Tools (Page 2)":"&eИнструменты (Страница 2)",
-    "&7After you get your shears, place your pumpkin on the ground and use the shears on it, to carve it, of course.":"&7После того, как вы получили свои ножницы, положите тыкву на землю и используйте ножницы на ней, чтобы вырезать на ней лицо, конечно.",
-    "&eCarving! (Page 3)":"&eВырезка! (Страница 3)",
-    "&7To get a bit more creative with the carvings you will need better tools, those shears can barely cut things properly. You'll need ":"&7Чтобы покреативничать с вырезкой, вам понадобятся более хорошие инструменты, эти ножницы ели-ели что-то высекают.",
-    "&7Make a Botanist Workbench, we can use it to re-cut that Jack O' Lantern and get some better designs.":"&7Сделайте Верстак ботаника, и тогда мы сможем использовать его, чтобы вырезать этот Фонарь джека по новой, и сделать дизайн получше.",
-    "&e- Crow's Guide to Destroy the Scarecrows, Page 6":"&e- Воронье руководство по уничтожению пугал, страница 6",
-    "&eWork Ain't Easy (Page 6)":"&eРабота нелегкая (Страница 6)",
-    "&7From what we know so far, these things materialize out of unanimate structures. A different look to the structure means a different scarecrow.":"&7Из того, что мы знаем, эти штуки материализуются из неподвижных структур. Другой вид структуры означает другой вид пугала.",
-    "&7We know that their leader has a metal hook on its left arm, because the idiot who built it ran out of wooden fences. Can you believe it?? Anyway, we know how its structure is, but we do not know its face. You will need to get creative with the carving and try all carvings until it works, you know?":"&7Мы знаем, что их лидер имеет металлический крюк на левой руке, потому что тот идиот, который его построил, потратил весь деревянный забор. Вы вообще можете себе такое представить?? В любом случае, мы знаем его структуру, но мы не знаем его лица. Вам придется поэкспериментировать с вырезкой и попробовать все варианты, пока не получится, понимаете?",
-    "&e- Crow's Guide to Destroy the Scarecrows, Page 5":"&e- Воронье руководство по уничтожению пугал, страница 5",
-    "&eWhat We Know (Page 5)":"&eЧто мы знаем (Страница 5)",
     "&7Only way they can bring themselves to life is if they have some light on their pumpkin, so grab a torch and combine it with your carved pumpkin to make a \\\"jack o' lantern\\\".":"&7Они смогут придти к жизни, только если в их тыкве будет какой-то свет, так что возьмите факел и совместите его со своей вырезанной тыквой, чтобы сделать \\\"Светильник Джека\\\".",
-    "&eLights up! (Page 4)":"&eДа будет свет! (Страница 4)",
-    "&7Now that you got that workbench, let's start carving!":"&7Теперь, когда у нас есть этот верстак, начнем же вырезать!",
-    "&7Carve whatever design you want, let's try it with the structure to see if we can summon their leader.":"&7Вырежите тот рисунок, который хотите, попробуйте поставить его на структуру, и тогда посмотрим, призовет ли это их лидера.",
-    "&e- Crow's Guide to Destroy the Scarecrows, Page 7":"&e- Воронье руководство по уничтожению пугал, страница 7",
-    "&eCarve a fancy one":"&eВырежите красивенькую",
-    "&eFancy Carving (Page 7)":"&eКрасивая вырезка (Страница 7)",
     "&7And for your next step, try and make a Scary Scarecrow!":"&7И для следующего шага, попробуйте сделать Страшное пугало!",
     "&7Then, try as many carved jack o lanterns as you can, until that bastard shows up. The stupid thing has something &oDevious&r &7planned.":"&7Потом, опробуйте так много вырезанных Фонарей Джека, сколько сможете, пока не появится этот ублюдок.",
-    "&e- Crow's Guide to Destroy the Scarecrows, Page 8":"&e-Воронье руководство по уничтожению пугал, страница Страница 8",
-    "&eSummoning the Bastard (Page 8)":"&eПризываем ублюдка (Страница 8)",
-    "&7The leader of the Scarecrows, \\\"Sir Scar Crow\\\", named after once getting scarred by a Crow, and because it rhymes with scarecrow, apparently.":"&7Лидер пугал, \\\"Сэр Вороний Шрам\\\", названный так после получения шрама от ворона.",
-    "&7He's a bit of a coward, will run away from you and attack you from the distance, while summoning undead beings to attack you.":"&7Он немного трус, поэтому будет убегать от вас и атаковать на дистанции, призывая нежить, наносящую вам урон.",
-    "Defeat Sir Scar Crow":"Победите Сэра Вороньего Шрама",
-    "&f &e&lSir Scar Crow":"&f &e&lСэр Вороний Шрам",
-    "&7Thank you, Flameborn, for helping us destroy this bastard for once.":"&7Благодарю, Пламерожденный, за помощь нам в уничтожении этого ублюдка хотя бы в этот раз.",
-    "&7As a reward we will give you his weapon, which we stole from him a few years ago out of sheer luck. He's extremely dangerous with it so you were lucky to not fight him like that.":"&7В качестве награды, мы дадим вам это оружие, которое мы украли у него пару лет назад из чистой удачи. Он невероятно опасен с ним, так что вам повезло, что не пришлось драться с ним таким.",
-    "&eWe will not eat your crops,":"&eМы не будем съедать твой огород,",
-    "&e- The Crows":"&e- Вороны",
     "Continue":"Продолжить",
-    "&eLetter from The Crows":"&eПисьмо от Ворон",
     "Kill these Damn Scarcrows":"Убейте эти чертовы пугала",
     "&7Have something fun!":"&7Повеселитесь!",
     "&4Mythic Challenge: Kill Mythic Scarcrow":"&4Мифическое испытание: Убейте мифическое пугало",
@@ -3317,6 +3341,5 @@
     "You did it!":"Вы сделали это!",
     "Kill the bastard again":"Убейте ублюдка ещё раз",
     "&7You have defeated him in the hourglass!":"&7Вы победили его в песочных часах!",
-    "Nice!":"Круто!",
-    " &cThe Scarred Night":" &cИзраненная Ночь"
+    "Nice!":"Круто!"
 }

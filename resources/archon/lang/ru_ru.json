@@ -251,5 +251,6 @@
   "advancements.archon.learn_all_spells.description": "Заучите все заклинания",
 
   "text.archon.book.landing_text": "Эта книга наставит вас на путь настоящего волшебника!",
-  "text.archon.book.subtitle": "Путеводитель мира магии"
+  "text.archon.book.subtitle": "Путеводитель мира магии",
+  "summon.archon.deathstrider": "Смертоходец"
 }

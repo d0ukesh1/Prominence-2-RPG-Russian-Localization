@@ -1,0 +1,6 @@
+{
+  "item.extendedae.threshold_export_bus": "МЭ-шина экспорта по порогу",
+  "gui.extendedae.threshold_export_bus": "МЭ-шина экспорта по порогу",
+  "gui.extendedae.threshold_export_bus.greater": "Работать при превышении порога",
+  "gui.extendedae.threshold_export_bus.lower": "Работать при значении ниже порога"
+}

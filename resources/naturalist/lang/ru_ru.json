@@ -341,5 +341,10 @@
   "text.autoconfig.naturalist.option.tortoiseSpawnWeight": "Tortoise Spawn Weight",
   "text.autoconfig.naturalist.option.duckSpawnWeight": "Duck Spawn Weight",
   "text.autoconfig.naturalist.option.removeSavannaFarmAnimals": "Remove Farm Animals in Savanna Biomes",
-  "text.autoconfig.naturalist.option.removeSwampFarmAnimals": "Remove Farm Animals in Swamp Biomes"
+  "text.autoconfig.naturalist.option.removeSwampFarmAnimals": "Remove Farm Animals in Swamp Biomes",
+  "item.naturalist.bee": "Пчела",
+  "item.naturalist.dragonfly": "Стрекоза",
+  "item.naturalist.endermite": "Эндермик",
+  "item.naturalist.firefly": "Светлячок",
+  "item.naturalist.silverfish": "Пегая рыба"
 }

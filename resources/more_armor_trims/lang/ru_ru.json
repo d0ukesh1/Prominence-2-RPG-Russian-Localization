@@ -22,5 +22,11 @@
   "trim_pattern.more_armor_trims.origin_armor_trim_smithing_template": "Шаблон отделки «Исток»",
 
   "advancements.adventure.trim_with_all_armor_patterns.title": "Полная коллекция карт",
-  "advancements.adventure.trim_with_all_armor_patterns.description": "Примените каждый шаблон кузнечной отделки хотя бы один раз"
+  "advancements.adventure.trim_with_all_armor_patterns.description": "Примените каждый шаблон кузнечной отделки хотя бы один раз",
+  "trim_pattern.more_armor_trims.twilight": "Отделка «Сумерки»",
+  "trim_pattern.more_armor_trims.parasite": "Отделка «Паразит»",
+  "trim_pattern.more_armor_trims.witness": "Отделка «Свидетель»",
+  "trim_pattern.more_armor_trims.twilight_armor_trim_smithing_template": "Отделка «Сумерки»",
+  "trim_pattern.more_armor_trims.parasite_armor_trim_smithing_template": "Отделка «Паразит»",
+  "trim_pattern.more_armor_trims.witness_armor_trim_smithing_template": "Отделка «Свидетель»"
 }

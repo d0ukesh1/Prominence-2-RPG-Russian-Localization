@@ -325,5 +325,9 @@
 	"effect.createaddition.shocking.description": "Вызывает серьезное снижение скорости передвижения.",
 
 	"createaddition.subtitle.loud_zap": "Катушка Теслы бьет молнией",
-	"createaddition.subtitle.little_zap": "Катушка Теслы искрит"
+	"createaddition.subtitle.little_zap": "Катушка Теслы искрит",
+  "attack.death.createaddition.barbed_wire": "%1$s пытался пересечь колючую проволоку",
+  "attack.death.createaddition.barbed_wire.player": "%1$s пытался пересечь колючую проволоку, сражаясь с %2$s",
+  "attack.death.createaddition.tesla_coil": "%1$s получил смертельный удар током",
+  "attack.death.createaddition.tesla_coil.player": "%1$s получил смертельный удар током, сражаясь с %2$s"
 }
