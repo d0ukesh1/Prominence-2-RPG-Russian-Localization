@@ -41,16 +41,16 @@
 	"item.mcda.splendid_robe_leggings":	 "Великолепные Штаны",
 
 	"item.mcda.splendid_robe.tooltip_1":	"Эта выдающаяся роба",
-	"item.mcda.splendid_robe.tooltip_2":	"носилась закаленными воинами Илладжерами,",
-	"item.mcda.splendid_robe.tooltip_3":	"защищавшими Арх-Илладжера.",
+	"item.mcda.splendid_robe.tooltip_2":	"носилась закаленными воинами разбойниками,",
+	"item.mcda.splendid_robe.tooltip_3":	"защищавшими Архиразбойника.",
 
 	"item.mcda.splendid_robe.effect.tooltip_1":	 "Великолепная Атака",
 
 	"item.mcda.battle_robe_chestplate":	 "Боевая Роба",
 	"item.mcda.battle_robe_leggings":	 "Боевая Штаны",
 
-	"item.mcda.battle_robe.tooltip_1":	"Носимая выдающимися Вызывателями Илладжерами",
-	"item.mcda.battle_robe.tooltip_2":	"из двора Арх-Илладжера.",
+	"item.mcda.battle_robe.tooltip_1":	"Носимая выдающимися Призывателями",
+	"item.mcda.battle_robe.tooltip_2":	"из двора Архиразбойника.",
 
 	"item.mcda.champions_armor_helmet":	 "Шлем Чемпиона",
 	"item.mcda.champions_armor_chestplate":	 "Нагрудник Чемпиона",
@@ -91,7 +91,7 @@
 
 	"item.mcda.dark_armor.tooltip_1":	 "Эта броня, созданная в чернейших",
 	"item.mcda.dark_armor.tooltip_2":	 "глубинах Огненной Кузни, носимая",
-	"item.mcda.dark_armor.tooltip_3":	 "королевским стражем Илладжеров.",
+	"item.mcda.dark_armor.tooltip_3":	 "королевским стражем разбойников.",
 
 	"item.mcda.royal_guard_armor_helmet":	 "Шлем Королевского Стража",
 	"item.mcda.royal_guard_armor_chestplate":	 "Нагрудник Королевского Стража",
@@ -100,7 +100,7 @@
 
 	"item.mcda.royal_guard_armor.tooltip_1":	"Эта броня, созданная в чернейших",
 	"item.mcda.royal_guard_armor.tooltip_2":	"глубинах Огненной Кузни, носимая",
-	"item.mcda.royal_guard_armor.tooltip_3":	"королевским стражем Илладжеров.",
+	"item.mcda.royal_guard_armor.tooltip_3":	"королевским стражем разбойников.",
 
 	"item.mcda.evocation_robe_helmet":	"Шляпа Вызывания",
 	"item.mcda.evocation_robe_chestplate":	"Роба Вызывания",
@@ -116,7 +116,7 @@
 	"item.mcda.ember_robe_chestplate":	"Пепельная Роба",
 	"item.mcda.ember_robe_leggings":	"Пепельные Штаны",
 
-	"item.mcda.ember_robe.tooltip_1":	 "Роба, созданная Вызывателями Илладжерами",
+	"item.mcda.ember_robe.tooltip_1":	 "Роба, созданная Призывателями",
 	"item.mcda.ember_robe.tooltip_2":	 "чтобы отличать себя",
 	"item.mcda.ember_robe.tooltip_3":	 "от обычной стражи.",
 
@@ -188,7 +188,7 @@
 
 	"item.mcda.renegade_armor.tooltip_1":	 "Эта броня сделала хорошую оплату",
 	"item.mcda.renegade_armor.tooltip_2":	 "наемникам, нанятым чтобы защищать",
-	"item.mcda.renegade_armor.tooltip_3":	 "деревни от набегов Илладжеров.",
+	"item.mcda.renegade_armor.tooltip_3":	 "деревни от набегов разбойников.",
 
 	"item.mcda.renegade_armor.effect.tooltip_1":	"Спешка Перебежчика",
 

@@ -27,5 +27,188 @@
         "value": " ед. используемой порчи"
       }
     ]
+  },
+  {
+    "target_class": {
+      "name": "elocindev.eldritch_end.registry.ItemRegistry",
+      "method": "<clinit>",
+      "local": ""
+    },
+    "pairs": [
+      {
+        "key": "Etyr Infusion",
+        "value": "Этировое Улучшение"
+      },
+      {
+        "key": "Corruption Infusion",
+        "value": "Улучшение Порчи"
+      },
+      {
+        "key": " (Tier I)",
+        "value": " (Уровень I)"
+      }
+    ]
+  },
+  {
+    "target_class": {
+      "name": "elocindev.eldritch_end.item.spawneggs.EyeEgg",
+      "method": "<init>",
+      "local": ""
+    },
+    "pairs": [
+      {
+        "key": "§l• §9Arcane Missile §8(6s Cooldown)",
+        "value": "§l• §9Чародейские стрелы §8(перезарядка 6 с)"
+      },
+      {
+        "key": "§7Shoots three arcane missiles at every enemy in its field of vision.",
+        "value": "§7Выпускает три магических снаряда во всех врагов в поле его зрения."
+      },
+      {
+        "key": "§l• §9Flame Blast §8(8s Cooldown)",
+        "value": "§l• §9Огненный взрыв §8(перезарядка 8 с)"
+      },
+      {
+        "key": "§7The Eye fires three linear blasts at each enemy in its field of vision sequentially after a delay.",
+        "value": "§7Древнее Око выпускает три линейных взрыва по каждому врагу в поле его зрения один за другим с задержкой."
+      },
+      {
+        "key": "§l• §9Resonating Crystals §8(20s Cooldown)",
+        "value": "§l• §9Резонирующие кристаллы §8(перезарядка 20 с)"
+      },
+      {
+        "key": "§7Sends crystals down onto up to seven targets, dealing damage in an area upon impact. These crystals can be damaged to deal",
+        "value": "§7Направляет кристаллы до семи целей, нанося урон по площади при попадании. Эти кристаллы можно повредить, чтобы нанести"
+      },
+      {
+        "key": "§7the damage dealt to them directly to The Eye. Destroying a crystal deals heavy damage to The Eye.",
+        "value": "§7полученный урон напрямую Древнему Оку. Разрушение кристалла наносит Древнему Оку сильный урон."
+      },
+      {
+        "key": "§7If not dealt with, the crystals explode, dealing the same damage on impact in an area.",
+        "value": "§7Если их не уничтожить, кристаллы взрываются, нанося такой же урон по площади при попадании."
+      }
+    ]
+  },
+  {
+    "target_class": {
+      "name": "elocindev.eldritch_end.item.spawneggs.TentacleEgg",
+      "method": "<init>",
+      "local": ""
+    },
+    "pairs": [
+      {
+        "key": "§l• §9Swirl §8(Basic Attack)",
+        "value": "§l• §9Вихрь §8(основная атака)"
+      },
+      {
+        "key": "§7Damages all creatures in a 2 block radius for §9",
+        "value": "§7Наносит всем существам в радиусе 2 блоков §9"
+      },
+      {
+        "key": "§7 damage.",
+        "value": "§7 урона."
+      },
+      {
+        "key": "§l• §9Azathoth's Gift §8(Passive)",
+        "value": "§l• §9Дар Азагота §8(пассивная)"
+      },
+      {
+        "key": "§7Grants immunity to §9corruption§7 damage.",
+        "value": "§7Даёт иммунитет к урону от §9порчи§7."
+      }
+    ]
+  },
+  {
+    "target_class": {
+      "name": "elocindev.eldritch_end.item.spawneggs.AberrationEgg",
+      "method": "<init>",
+      "local": ""
+    },
+    "pairs": [
+      {
+        "key": "§l• §9Bite §8(Basic Attack)",
+        "value": "§l• §9Укус §8(основная атака)"
+      },
+      {
+        "key": "§7Bites the target and deals §c",
+        "value": "§7Наносит цели урон: §c"
+      },
+      {
+        "key": "§7 + §925% §7per §ncorruption stack§7.",
+        "value": "§7 + §925% §7за каждый §nстак порчи§7."
+      },
+      {
+        "key": "§7Applies §9§nCorruption§r§7 for ",
+        "value": "§7Накладывает §9§nПорчу§r§7 на "
+      },
+      {
+        "key": "s. Stacks don't reset its duration.",
+        "value": " с. Стаки не сбрасывают её длительность."
+      },
+      {
+        "key": "§l• §9Shadow's Grasp §8(Passive, 1s Cooldown)",
+        "value": "§l• §9Схватка Тени §8(пассивная, перезарядка 1 с)"
+      },
+      {
+        "key": "§7Heals 10% of max health if walking on Abysmal Fronds.",
+        "value": "§7Лечит 10% от максимального здоровья при хождении по Пустошному покрову."
+      }
+    ]
+  },
+  {
+    "target_class": {
+      "name": "elocindev.eldritch_end.item.relics.Xal",
+      "method": "method_7851",
+      "local": ""
+    },
+    "pairs": [
+      {
+        "key": "Shadowburst",
+        "value": "Теневой Взрыв"
+      },
+      {
+        "key": " damage",
+        "value": " урона"
+      }
+    ]
+  },
+  {
+    "target_class": {
+      "name": "elocindev.eldritch_end.item.Necronomicon",
+      "method": "<init>",
+      "local": ""
+    },
+    "pairs": [
+      {
+        "key": "A forbidden tome unveiling eldritch secrets and cosmic horrors.",
+        "value": "Запретный фолиант, открывающий чуждые тайны и космические ужасы."
+      },
+      {
+        "key": "Delve into its pages to grasp unimaginable power,",
+        "value": "Погрузись в его страницы, чтобы обрести невообразимую силу,"
+      },
+      {
+        "key": "but risk losing sanity to the abyss of the forbidden knowledge.",
+        "value": "но с риском потерять рассудок в бездне запретного знания."
+      }
+    ]
+  },
+  {
+    "target_class": {
+      "name": "elocindev.eldritch_end.item.Necronomicon",
+      "method": "method_7851",
+      "local": ""
+    },
+    "pairs": [
+      {
+        "key": "Forbidden Knowledge",
+        "value": "Запретное Знание"
+      },
+      {
+        "key": "This item is not yet implemented!",
+        "value": "Этот предмет ещё не реализован!"
+      }
+    ]
   }
 ]

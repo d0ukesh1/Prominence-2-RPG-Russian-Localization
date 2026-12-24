@@ -1,0 +1,417 @@
+{
+  "text.config.mythicupgrades-config.title": [
+    {
+      "text": "Настройки мода \"Mythic Upgrades\"",
+      "color": "dark_purple",
+      "bold": true
+    }
+  ],
+  "text.config.mythicupgrades-config.category.aquamarineConfig": [
+    {
+      "text": "Аквамарин",
+      "color": "aqua",
+      "bold": true
+    }
+  ],
+  "text.config.mythicupgrades-config.category.peridotConfig": [
+    {
+      "text": "Перидот",
+      "color": "green",
+      "bold": true
+    }
+  ],
+  "text.config.mythicupgrades-config.category.sapphireConfig": [
+    {
+      "text": "Сапфир",
+      "color": "dark_blue",
+      "bold": true
+    }
+  ],
+  "text.config.mythicupgrades-config.category.rubyConfig": [
+    {
+      "text": "Рубин",
+      "color": "red",
+      "bold": true
+    }
+  ],
+  "text.config.mythicupgrades-config.category.topazConfig": [
+    {
+      "text": "Топаз",
+      "color": "gold",
+      "bold": true
+    }
+  ],
+  "text.config.mythicupgrades-config.category.ametrineConfig": [
+    {
+      "text": "Аметрин",
+      "color": "dark_purple",
+      "bold": true
+    }
+  ],
+  "text.config.mythicupgrades-config.category.jadeConfig": [
+    {
+      "text": "Нефрит",
+      "color": "dark_green",
+      "bold": true
+    }
+  ],
+  "text.config.mythicupgrades-config.option.aquamarineConfig.ice_shield_duration": [
+    {
+      "text": "Длительность замедления от эффекта\"Щит океана\" (броня)",
+      "color": "aqua"
+    }
+  ],
+  "text.config.mythicupgrades-config.option.aquamarineConfig.ice_shield_amplifier": [
+    {
+      "text": "Сила эффекта \"Щит океана\" (броня)",
+      "color": "aqua"
+    }
+  ],
+  "text.config.mythicupgrades-config.option.aquamarineConfig.tools_freeze_duration": [
+    {
+      "text": "Длительность заморозки от инструментов",
+      "color": "aqua"
+    }
+  ],
+  "text.config.mythicupgrades-config.option.peridotConfig.poisonous_thorns_amplifier": [
+    {
+      "text": "Сила эффекта \"Ядовитые шипы\" (броня)",
+      "color": "green"
+    }
+  ],
+  "text.config.mythicupgrades-config.option.peridotConfig.poisonous_thorns_poison_duration": [
+    {
+      "text": "Длительность отравления от эффекта \"Ядовитые шипы\" (броня)",
+      "color": "green"
+    }
+  ],
+  "text.config.mythicupgrades-config.option.peridotConfig.tools_poison_duration": [
+    {
+      "text": "Длительность эффекта \"Отравление\" (инструменты)",
+      "color": "green"
+    }
+  ],
+  "text.config.mythicupgrades-config.option.peridotConfig.tools_poison_amplifier": [
+    {
+      "text": "Сила эффекта \"Отравление\" (инструменты)",
+      "color": "green"
+    }
+  ],
+  "text.config.mythicupgrades-config.option.topazConfig.item_mastery_amplifier": [
+    {
+      "text": "Сила эффекта \"Владение предметом\" (броня)",
+      "color": "gold"
+    }
+  ],
+  "text.config.mythicupgrades-config.option.topazConfig.topaz_tools_fire_seconds": [
+    {
+      "text": "Время горения существ после удара инструментами",
+      "color": "gold"
+    }
+  ],
+  "text.config.mythicupgrades-config.option.sapphireConfig.damage_deflection_amplifier": [
+    {
+      "text": "Сила эффекта \"Отражение урона\" (броня)",
+      "color": "blue"
+    }
+  ],
+  "text.config.mythicupgrades-config.option.sapphireConfig.tools_percentage_damage_percent": [
+    {
+      "text": "Урон в % от максимального здоровья цели (инструменты)",
+      "color": "blue"
+    }
+  ],
+  "text.config.mythicupgrades-config.option.rubyConfig.spelunker_amplifier": [
+    {
+      "text": "Сила эффекта \"Спелеолог\"",
+      "color": "red"
+    }
+  ],
+  "text.config.mythicupgrades-config.option.rubyConfig.tools_haste_amplifier": [
+    {
+      "text": "Сила эффекта \"Спешка\" (инструменты)",
+      "color": "red"
+    }
+  ],
+  "text.config.mythicupgrades-config.option.ametrineConfig.arcane_aura_duration": [
+    {
+      "text": "Длительность левитации от эффекта \"Аура Аркана\" (броня)",
+      "color": "dark_purple"
+    }
+  ],
+  "text.config.mythicupgrades-config.option.ametrineConfig.arcane_aura_amplifier": [
+    {
+      "text": "Сила левитации от эффекта \"Аура Аркана\" (броня)",
+      "color": "dark_purple"
+    }
+  ],
+  "text.config.mythicupgrades-config.option.ametrineConfig.tools_levitation_duration": [
+    {
+      "text": "Длительность эффекта \"Левитация\" (инструменты)",
+      "color": "dark_purple"
+    }
+  ],
+  "text.config.mythicupgrades-config.option.ametrineConfig.tools_levitation_amplifier": [
+    {
+      "text": "Сила эффекта \"Левитация\" (инструменты)",
+      "color": "dark_purple"
+    }
+  ],
+  "text.config.mythicupgrades-config.option.jadeConfig.speed_amplifier": [
+    {
+      "text": "Сила эффекта \"Скорость\" (броня)",
+      "color": "dark_green"
+    }
+  ],
+  "text.config.mythicupgrades-config.option.jadeConfig.jump_boost_amplifier": [
+    {
+      "text": "Сила эффекта \"Прыгучесть\" (броня)",
+      "color": "dark_green"
+    }
+  ],
+  "text.config.mythicupgrades-config.option.jadeConfig.tools_bouncer_duration": [
+    {
+      "text": "Длительность прыгучести от эффекта \"Попрыгун\" (инструменты)",
+      "color": "dark_green"
+    }
+  ],
+  "text.config.mythicupgrades-config.option.jadeConfig.tools_bouncer_amplifier": [
+    {
+      "text": "Сила эффекта \"Попрыгун\" (инструменты)",
+      "color": "dark_green"
+    }
+  ],
+  "pack.mythicupgrades.32x": "Mythic Upgrades 32x",
+  "item.mythicupgrades.aquamarine": "Аквамарин",
+  "item.mythicupgrades.aquamarine_ingot": "Аквамариновый слиток",
+  "item.mythicupgrades.aquamarine_crystal_shard": "Осколок аквамарина",
+  "item.mythicupgrades.aquamarine_potion": "Аквамариновое зелье",
+  "item.mythicupgrades.aquamarine_helmet": "Аквамариновый шлем",
+  "item.mythicupgrades.aquamarine_chestplate": "Аквамариновый нагрудник",
+  "item.mythicupgrades.aquamarine_leggings": "Аквамариновые поножи",
+  "item.mythicupgrades.aquamarine_boots": "Аквамариновые ботинки",
+  "item.mythicupgrades.aquamarine_sword": "Аквамариновый меч",
+  "item.mythicupgrades.aquamarine_axe": "Аквамариновый топор",
+  "item.mythicupgrades.aquamarine_pickaxe": "Аквамариновая кирка",
+  "item.mythicupgrades.aquamarine_shovel": "Аквамариновая лопата",
+  "item.mythicupgrades.aquamarine_hoe": "Аквамариновая мотыга",
+  "block.mythicupgrades.aquamarine_ore": "Аквамариновая руда",
+  "block.mythicupgrades.deepslate_aquamarine_ore": "Аквамариноносный глубинный сланец",
+  "block.mythicupgrades.aquamarine_block": "Блок аквамарина",
+  "block.mythicupgrades.aquamarine_crystal_block": "Блок аквамариновых кристаллов",
+  "block.mythicupgrades.aquamarine_crystal_cluster": "Аквамариновая друза",
+  "item.mythicupgrades.peridot": "Перидот",
+  "item.mythicupgrades.peridot_ingot": "Перидотовый слиток",
+  "item.mythicupgrades.peridot_crystal_shard": "Осколок перидота",
+  "item.mythicupgrades.peridot_potion": "Перидотовое зелье",
+  "item.mythicupgrades.peridot_helmet": "Перидотовый шлем",
+  "item.mythicupgrades.peridot_chestplate": "Перидотовый нагрудник",
+  "item.mythicupgrades.peridot_leggings": "Перидотовые поножи",
+  "item.mythicupgrades.peridot_boots": "Перидотовые ботинки",
+  "item.mythicupgrades.peridot_sword": "Перидотовый меч",
+  "item.mythicupgrades.peridot_axe": "Перидотовый топор",
+  "item.mythicupgrades.peridot_pickaxe": "Перидотовая кирка",
+  "item.mythicupgrades.peridot_shovel": "Перидотовая лопата",
+  "item.mythicupgrades.peridot_hoe": "Перидотовая мотыга",
+  "block.mythicupgrades.peridot_ore": "Перидотовая руда",
+  "block.mythicupgrades.deepslate_peridot_ore": "Перидотоносный глубинный сланец",
+  "block.mythicupgrades.peridot_block": "Блок перидота",
+  "block.mythicupgrades.peridot_crystal_block": "Блок перидотовых кристаллов",
+  "block.mythicupgrades.peridot_crystal_cluster": "Перидотовая друза",
+  "item.mythicupgrades.ruby": "Рубин",
+  "item.mythicupgrades.ruby_ingot": "Рубиновый слиток",
+  "item.mythicupgrades.ruby_crystal_shard": "Осколок рубина",
+  "item.mythicupgrades.ruby_potion": "Рубиновое зелье",
+  "item.mythicupgrades.ruby_axe": "Рубиновый топор",
+  "item.mythicupgrades.ruby_pickaxe": "Рубиновая кирка",
+  "item.mythicupgrades.ruby_shovel": "Рубиновая лопата",
+  "item.mythicupgrades.ruby_hoe": "Рубиновая мотыга",
+  "item.mythicupgrades.ruby_sword": "Рубиновый меч",
+  "item.mythicupgrades.ruby_helmet": "Рубиновый шлем",
+  "item.mythicupgrades.ruby_chestplate": "Рубиновый нагрудник",
+  "item.mythicupgrades.ruby_leggings": "Рубиновые поножи",
+  "item.mythicupgrades.ruby_boots": "Рубиновые ботинки",
+  "block.mythicupgrades.ruby_ore": "Рубиновая руда",
+  "block.mythicupgrades.ruby_block": "Рубиновый блок",
+  "block.mythicupgrades.ruby_crystal_block": "Блок рубиновых кристаллов",
+  "block.mythicupgrades.ruby_crystal_cluster": "Рубиновая друза",
+  "item.mythicupgrades.sapphire": "Сапфир",
+  "item.mythicupgrades.sapphire_ingot": "Сапфировый слиток",
+  "item.mythicupgrades.sapphire_crystal_shard": "Осколок сапфира",
+  "item.mythicupgrades.sapphire_potion": "Сапфировое зелье",
+  "item.mythicupgrades.sapphire_helmet": "Сапфировый шлем",
+  "item.mythicupgrades.sapphire_chestplate": "Сапфировый нагрудник",
+  "item.mythicupgrades.sapphire_leggings": "Сапфировые поножи",
+  "item.mythicupgrades.sapphire_boots": "Сапфировые ботинки",
+  "item.mythicupgrades.sapphire_sword": "Сапфировый меч",
+  "item.mythicupgrades.sapphire_axe": "Сапфировый топор",
+  "item.mythicupgrades.sapphire_pickaxe": "Сапфировая кирка",
+  "item.mythicupgrades.sapphire_shovel": "Сапфировая лопата",
+  "item.mythicupgrades.sapphire_hoe": "Сапфировая мотыга",
+  "block.mythicupgrades.sapphire_ore": "Сапфировая руда",
+  "block.mythicupgrades.deepslate_sapphire_ore": "Сапфироносный глубинный сланец",
+  "block.mythicupgrades.sapphire_block": "Блок сапфира",
+  "block.mythicupgrades.sapphire_crystal_block": "Блок сапфировых кристаллов",
+  "block.mythicupgrades.sapphire_crystal_cluster": "Сапфировая друза",
+  "item.mythicupgrades.topaz": "Топаз",
+  "item.mythicupgrades.topaz_ingot": "Топазовый слиток",
+  "item.mythicupgrades.topaz_crystal_shard": "Осколок топаза",
+  "item.mythicupgrades.topaz_potion": "Топазовое зелье",
+  "item.mythicupgrades.topaz_helmet": "Топазовый шлем",
+  "item.mythicupgrades.topaz_chestplate": "Топазовый нагрудник",
+  "item.mythicupgrades.topaz_leggings": "Топазовые поножи",
+  "item.mythicupgrades.topaz_boots": "Топазовые ботинки",
+  "item.mythicupgrades.topaz_sword": "Топазовый меч",
+  "item.mythicupgrades.topaz_axe": "Топазовый топор",
+  "item.mythicupgrades.topaz_pickaxe": "Топазовая кирка",
+  "item.mythicupgrades.topaz_shovel": "Топазовая лопата",
+  "item.mythicupgrades.topaz_hoe": "Топазовая мотыга",
+  "block.mythicupgrades.topaz_ore": "Топазовая руда",
+  "block.mythicupgrades.deepslate_topaz_ore": "Топазоносный глубинный санец",
+  "block.mythicupgrades.topaz_block": "Блок топаза",
+  "block.mythicupgrades.topaz_crystal_block": "Блок топазовых кристаллов",
+  "block.mythicupgrades.topaz_crystal_cluster": "Топазовая друза",
+  "item.mythicupgrades.ametrine": "Аметрин",
+  "item.mythicupgrades.ametrine_ingot": "Аметриновый слиток",
+  "item.mythicupgrades.ametrine_crystal_shard": "Осколок аметрина",
+  "item.mythicupgrades.ametrine_potion": "Аметриновое зелье",
+  "item.mythicupgrades.ametrine_helmet": "Аметриновый шлем",
+  "item.mythicupgrades.ametrine_chestplate": "Аметриновый нагрудник",
+  "item.mythicupgrades.ametrine_leggings": "Аметриновые поножи",
+  "item.mythicupgrades.ametrine_boots": "Аметриновые ботинки",
+  "item.mythicupgrades.ametrine_sword": "Аметриновый меч",
+  "item.mythicupgrades.ametrine_axe": "Аметриновый топор",
+  "item.mythicupgrades.ametrine_pickaxe": "Аметриновая кирка",
+  "item.mythicupgrades.ametrine_shovel": "Аметриновая лопата",
+  "item.mythicupgrades.ametrine_hoe": "Аметриновая мотыга",
+  "block.mythicupgrades.ametrine_ore": "Аметриновая руда",
+  "block.mythicupgrades.ametrine_block": "Блок аметрина",
+  "block.mythicupgrades.ametrine_crystal_block": "Блок аметриновых кристаллов",
+  "block.mythicupgrades.ametrine_crystal_cluster": "Аметриновая друза",
+  "item.mythicupgrades.jade": "Нефрит",
+  "item.mythicupgrades.jade_ingot": "Нефритовый слиток",
+  "item.mythicupgrades.jade_crystal_shard": "Осколок нефрита",
+  "item.mythicupgrades.jade_potion": "Нефритовое зелье",
+  "item.mythicupgrades.jade_helmet": "Нефритовый шлем",
+  "item.mythicupgrades.jade_chestplate": "Нефритовый нагрудник",
+  "item.mythicupgrades.jade_leggings": "Нефритовые поножи",
+  "item.mythicupgrades.jade_boots": "Нефритовые ботинки",
+  "item.mythicupgrades.jade_sword": "Нефритовый меч",
+  "item.mythicupgrades.jade_axe": "Нефритовый топор",
+  "item.mythicupgrades.jade_pickaxe": "Нефритовая кирка",
+  "item.mythicupgrades.jade_shovel": "Нефритовая лопата",
+  "item.mythicupgrades.jade_hoe": "Нефритовая мотыга",
+  "block.mythicupgrades.jade_ore": "Нефритовая руда",
+  "block.mythicupgrades.jade_block": "Блок нефрита",
+  "block.mythicupgrades.jade_crystal_block": "Блок аметистовых кристаллов",
+  "block.mythicupgrades.jade_crystal_cluster": "Нефритовая друза",
+  "item.mythicupgrades.raw_necoium": "Сырой некопиум",
+  "item.mythicupgrades.necoium_ingot": "Некопиумовый слиток",
+  "block.mythicupgrades.necoium_ore": "Некопиумовая руда",
+  "block.mythicupgrades.necoium_block": "Блок некопиума",
+  "block.mythicupgrades.raw_necoium_block": "Блок сырого некопиума",
+  "item.mythicupgrades.aquamarine_upgrade_smithing_template": "Кузнечный шаблон",
+  "item.mythicupgrades.peridot_upgrade_smithing_template": "Кузнечный шаблон",
+  "item.mythicupgrades.ruby_upgrade_smithing_template": "Кузнечный шаблон",
+  "item.mythicupgrades.sapphire_upgrade_smithing_template": "Кузнечный шаблон",
+  "item.mythicupgrades.topaz_upgrade_smithing_template": "Кузнечный шаблон",
+  "item.mythicupgrades.ametrine_upgrade_smithing_template": "Кузнечный шаблон",
+  "item.mythicupgrades.jade_upgrade_smithing_template": "Кузнечный шаблон",
+  "effect.mythicupgrades.poisonous_thorns": "Ядовитые шипы",
+  "effect.mythicupgrades.ice_shield": "Ледяной щит",
+  "effect.mythicupgrades.freeze": "Заморозка",
+  "effect.mythicupgrades.damage_deflection": "Отражение урона",
+  "effect.mythicupgrades.item_mastery": "Владение предметом",
+  "effect.mythicupgrades.arcane_aura": "Аура Аркана",
+  "effect.mythicupgrades.spelunker": "Спелеолог",
+  "effect.mythicupgrades.bouncer": "Попрыгун",
+  "defaultArmorTooltip.description": "Надень полный набор брони, чтобы получить усиления!",
+  "aquamarine_armor.description": "Бонус набора: Ледяной щит %s",
+  "aquamarine_tool.description": "Замораживает врага при ударе.",
+  "peridot_armor.description": "Бонус набора: Ядовитые шипы %s",
+  "peridot_tool.description": "Отравляет врага при ударе.",
+  "ruby_tool.description": "Даёт Спешку в основной руке.",
+  "ruby_armor.description": "Бонус набора: Старатель %s",
+  "sapphire_armor.description": "Бонус набора: Отклонение урона %s",
+  "sapphire_tool.description": "Наносит дополнительный урон, равный %d%% от максимального здоровья цели.",
+  "topaz_armor.description": "Бонус набора: Защита, Мастерство предметов %s и Огнестойкость",
+  "topaz_tool.description": "Прочность в 3 раза выше и улучшенные характеристики, поджигает врагов при ударе и плавит добычу.",
+  "ametrine_armor.description": "Бонус набора: Арканная аура %s",
+  "ametrine_tool.description": "Левитирует врага при ударе.",
+  "jade_armor.description": "Бонус набора: Скорость %s и Прыгучесть %s",
+  "jade_tool.description": "Даёт Прыгучесть при ударе.",
+  "death.attack.deflecting": "%s забыл что отраженный от %s урон может убить",
+  "death.attack.deflecting.item": "%s забыл что отраженный от %s, держащего %s, может убить",
+  "death.attack.percentage": "Магический процентный урон умножил жизнь %s на ноль, пока тот сражался с %s",
+  "death.attack.percentage.item": "Магический процентный урон умножил жизнь %s на ноль, пока тот сражался с %s, держащим %s",
+  "item.minecraft.smithing_template.aquamarine_upgrade.additions_slot_description": "Добавьте аквамариновый слиток",
+  "item.minecraft.smithing_template.aquamarine_upgrade.applies_to": "Незеритовое снаряжение",
+  "item.minecraft.smithing_template.aquamarine_upgrade.base_slot_description": "Добавьте незеритовую броню",
+  "item.minecraft.smithing_template.aquamarine_upgrade.ingredients": "Аквамариновый слиток",
+  "upgrade.minecraft.aquamarine_upgrade": "Аквамариновое улучшение",
+  "item.minecraft.smithing_template.peridot_upgrade.additions_slot_description": "Добавьте перидотовый слиток",
+  "item.minecraft.smithing_template.peridot_upgrade.applies_to": "Незеритовое снаряжение",
+  "item.minecraft.smithing_template.peridot_upgrade.base_slot_description": "Добавьте незеритовую броню или оружие",
+  "item.minecraft.smithing_template.peridot_upgrade.ingredients": "Перидотовый слиток",
+  "upgrade.minecraft.peridot_upgrade": "Перидотовое улучшение",
+  "item.minecraft.smithing_template.ruby_upgrade.additions_slot_description": "Добавьте рубиновый слиток",
+  "item.minecraft.smithing_template.ruby_upgrade.applies_to": "Незеритовое снаряжение",
+  "item.minecraft.smithing_template.ruby_upgrade.base_slot_description": "Добавьте незеритовый инструмент",
+  "item.minecraft.smithing_template.ruby_upgrade.ingredients": "Рубиновый слиток",
+  "upgrade.minecraft.ruby_upgrade": "Рубиновое улучшение",
+  "item.minecraft.smithing_template.sapphire_upgrade.additions_slot_description": "Добавьте сапфировый слиток",
+  "item.minecraft.smithing_template.sapphire_upgrade.applies_to": "Незеритовое снаряжение",
+  "item.minecraft.smithing_template.sapphire_upgrade.base_slot_description": "Добавьте незеритовую броню или оружие",
+  "item.minecraft.smithing_template.sapphire_upgrade.ingredients": "Сапфировый слиток",
+  "upgrade.minecraft.sapphire_upgrade": "Сапфировое улучшение",
+  "item.minecraft.smithing_template.topaz_upgrade.additions_slot_description": "Добавьте топазовый слиток",
+  "item.minecraft.smithing_template.topaz_upgrade.applies_to": "Незеритовое снаряжение",
+  "item.minecraft.smithing_template.topaz_upgrade.base_slot_description": "Добавьте незеритовую броню, оружие или инструмент",
+  "item.minecraft.smithing_template.topaz_upgrade.ingredients": "Топазовый слиток",
+  "upgrade.minecraft.topaz_upgrade": "Топазовое улучшение",
+  "item.minecraft.smithing_template.ametrine_upgrade.additions_slot_description": "Добавьте аметриновый слиток",
+  "item.minecraft.smithing_template.ametrine_upgrade.applies_to": "Незеритовое снаряжение",
+  "item.minecraft.smithing_template.ametrine_upgrade.base_slot_description": "Добавьте незеритовую броню или оружие",
+  "item.minecraft.smithing_template.ametrine_upgrade.ingredients": "Аметриновый слиток",
+  "upgrade.minecraft.ametrine_upgrade": "Аметриновое улучшение",
+  "item.minecraft.smithing_template.jade_upgrade.additions_slot_description": "Добавьте нефритовый слиток",
+  "item.minecraft.smithing_template.jade_upgrade.applies_to": "Незеритовое снаряжение",
+  "item.minecraft.smithing_template.jade_upgrade.base_slot_description": "Добавьте незеритовую броню или оружие",
+  "item.minecraft.smithing_template.jade_upgrade.ingredients": "Нефритовый слиток",
+  "upgrade.minecraft.jade_upgrade": "Нефритовое улучшение",
+  "upgrade.mythicupgrades.aquamarine_upgrade": "Аквамариновое улучшение",
+  "item.mythicupgrades.smithing_template.aquamarine_upgrade.additions_slot_description": "Добавьте аквамариновый слиток",
+  "item.mythicupgrades.smithing_template.aquamarine_upgrade.applies_to": "Незеритовое снаряжение",
+  "item.mythicupgrades.smithing_template.aquamarine_upgrade.base_slot_description": "Добавьте незеритовую броню, оружие или инструмент",
+  "item.mythicupgrades.smithing_template.aquamarine_upgrade.ingredients": "Аквамариновый слиток",
+  "upgrade.mythicupgrades.peridot_upgrade": "Перидотовое улучшение",
+  "item.mythicupgrades.smithing_template.peridot_upgrade.additions_slot_description": "Добавьте перидотовый слиток",
+  "item.mythicupgrades.smithing_template.peridot_upgrade.applies_to": "Незеритовое снаряжение",
+  "item.mythicupgrades.smithing_template.peridot_upgrade.base_slot_description": "Добавьте незеритовую броню, оружие или инструмент",
+  "item.mythicupgrades.smithing_template.peridot_upgrade.ingredients": "Перидотовый слиток",
+  "upgrade.mythicupgrades.topaz_upgrade": "Топазовое улучшение",
+  "item.mythicupgrades.smithing_template.topaz_upgrade.additions_slot_description": "Добавьте топазовый слиток",
+  "item.mythicupgrades.smithing_template.topaz_upgrade.applies_to": "Незеритовое снаряжение",
+  "item.mythicupgrades.smithing_template.topaz_upgrade.base_slot_description": "Добавьте незеритовую броню, оружие или инструмент",
+  "item.mythicupgrades.smithing_template.topaz_upgrade.ingredients": "Топазовый слиток",
+  "upgrade.mythicupgrades.ruby_upgrade": "Рубиновое улучшение",
+  "item.mythicupgrades.smithing_template.ruby_upgrade.additions_slot_description": "Добавьте рубиновый слиток",
+  "item.mythicupgrades.smithing_template.ruby_upgrade.applies_to": "Незеритовое снаряжение",
+  "item.mythicupgrades.smithing_template.ruby_upgrade.base_slot_description": "Добавьте незеритовую броню, оружие или инструмент",
+  "item.mythicupgrades.smithing_template.ruby_upgrade.ingredients": "Рубиновый слиток",
+  "upgrade.mythicupgrades.sapphire_upgrade": "Сапфировое улучшение",
+  "item.mythicupgrades.smithing_template.sapphire_upgrade.additions_slot_description": "Добавьте сапфировый слиток",
+  "item.mythicupgrades.smithing_template.sapphire_upgrade.applies_to": "Незеритовое снаряжение",
+  "item.mythicupgrades.smithing_template.sapphire_upgrade.base_slot_description": "Добавьте незеритовую броню, оружие или инструмент",
+  "item.mythicupgrades.smithing_template.sapphire_upgrade.ingredients": "Сапфировый слиток",
+  "upgrade.mythicupgrades.ametrine_upgrade": "Аметриновое улучшение",
+  "item.mythicupgrades.smithing_template.ametrine_upgrade.additions_slot_description": "Добавьте аметриновый слиток",
+  "item.mythicupgrades.smithing_template.ametrine_upgrade.applies_to": "Незеритовое снаряжение",
+  "item.mythicupgrades.smithing_template.ametrine_upgrade.base_slot_description": "Добавьте незеритовую броню, оружие или инструмент",
+  "item.mythicupgrades.smithing_template.ametrine_upgrade.ingredients": "Аметриновый слиток",
+  "upgrade.mythicupgrades.jade_upgrade": "Нефритовое улучшение",
+  "item.mythicupgrades.smithing_template.jade_upgrade.additions_slot_description": "Добавьте нефритовый слиток",
+  "item.mythicupgrades.smithing_template.jade_upgrade.applies_to": "Незеритовое снаряжение",
+  "item.mythicupgrades.smithing_template.jade_upgrade.base_slot_description": "Добавьте незеритовую броню, оружие или инструмент",
+  "item.mythicupgrades.smithing_template.jade_upgrade.ingredients": "Нефритовый слиток"
+}

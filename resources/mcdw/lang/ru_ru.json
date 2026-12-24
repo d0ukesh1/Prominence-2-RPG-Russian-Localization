@@ -247,7 +247,7 @@
   "tooltip_info_item.mcdw.axe_1"              : "Топор это эффективное",
   "tooltip_info_item.mcdw.axe_2"              : "оружие, избранное",
   "tooltip_info_item.mcdw.axe_3"              : "безжалостными защитниками",
-  "tooltip_info_item.mcdw.axe_4"              : "армии Архи-Вызывателя",
+  "tooltip_info_item.mcdw.axe_4"              : "армии Архиразбойника",
   "tooltip_info_item.mcdw.axe_5"              : "",
 
   "tooltip_info_item.mcdw.firebrand_1"        : "Созданный в чернейших",
@@ -287,7 +287,7 @@
   "tooltip_info_item.mcdw.great_axeblade_5"   : "новое.",
 
   "tooltip_info_item.mcdw.heartstealer_1"     : "Подаренный одному из самых выдающихся",
-  "tooltip_info_item.mcdw.heartstealer_2"     : "генералов Архи-Вызывателя после",
+  "tooltip_info_item.mcdw.heartstealer_2"     : "генералов Архиразбойника после",
   "tooltip_info_item.mcdw.heartstealer_3"     : "их завоевания Побережья Кальмаров -",
   "tooltip_info_item.mcdw.heartstealer_4"     : "рунический клинок наполненный",
   "tooltip_info_item.mcdw.heartstealer_5"     : "черной магией.",
@@ -811,7 +811,7 @@
   "tooltip_info_item.mcdw.the_slicer_5"             : "броню.",
 
   "tooltip_info_item.mcdw.soul_crossbow_1"          : "Арбалет Души был создан",
-  "tooltip_info_item.mcdw.soul_crossbow_2"          : "таинственными Вызывателями и Зачарователями из",
+  "tooltip_info_item.mcdw.soul_crossbow_2"          : "таинственными Призывателями и Зачарователями из",
   "tooltip_info_item.mcdw.soul_crossbow_3"          : "Деревянных Особняков.",
 
   "tooltip_info_item.mcdw.soul_hunter_crossbow_1"   : "Этот арбалет был сделан в богатой на души",

@@ -385,7 +385,7 @@
       },
       {
         "key": "Frostmourne",
-        "value": "Ледяная скорбь"
+        "value": "Ледяная Скорбь"
       },
       {
         "key": "A'zhar",
@@ -466,6 +466,82 @@
       {
         "key": "A primordial essence bound to countless souls.",
         "value": "Первозданная сущность, связанная с бесчисленными душами."
+      }
+    ]
+  },
+  {
+    "target_class": {
+      "name": "elocindev.prominent.primordial.set.FrostMageArmorSetBonus",
+      "method": "<clinit>",
+      "local": ""
+    },
+    "pairs": [
+      {
+        "key": "Ekavar",
+        "value": "Экавар"
+      },
+      {
+        "key": "Frostmourne",
+        "value": "Ледяная Скорбь"
+      }
+    ]
+  },
+  {
+    "target_class": {
+      "name": "elocindev.prominent.primordial.set.ArcaneMageArmorSetBonus",
+      "method": "<clinit>",
+      "local": ""
+    },
+    "pairs": [
+      {
+        "key": "Ekavar",
+        "value": "Экавар"
+      },
+      {
+        "key": "Supernova",
+        "value": "Сверхновая"
+      },
+      {
+        "key": "Ash'edar",
+        "value": "Аш'эдар"
+      }
+    ]
+  },
+  {
+    "target_class": {
+      "name": "elocindev.prominent.primordial.set.AstralMageArmorSetBonus",
+      "method": "<clinit>",
+      "local": ""
+    },
+    "pairs": [
+      {
+        "key": "Ekavar",
+        "value": "Экавар"
+      },
+      {
+        "key": "Supernova",
+        "value": "Сверхновая"
+      }
+    ]
+  },
+  {
+    "target_class": {
+      "name": "elocindev.prominent.primordial.set.FireArmorSetBonus",
+      "method": "<clinit>",
+      "local": ""
+    },
+    "pairs": [
+      {
+        "key": "Ekavar",
+        "value": "Экавар"
+      },
+      {
+        "key": "Ash'edar",
+        "value": "Аш'эдар"
+      },
+      {
+        "key": "A'zhar",
+        "value": "А'зар"
       }
     ]
   }
